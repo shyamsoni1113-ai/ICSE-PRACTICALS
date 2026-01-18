@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mouse Events Example</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<center>
+    <button
+        onmouseover="window.status='Mouse is over the button';"
+        onmouseout="window.status='Mouse moved out of the button';"
+        onclick="window.status='Button clicked';">
+        Click Me
+    </button>
+</center>
+
+</body>
+</html>

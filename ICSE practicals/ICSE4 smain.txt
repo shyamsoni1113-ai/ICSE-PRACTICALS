@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h3>Enter Name Using Prompt Box</h3>
+
+<form>
+    <label>First Name:</label>
+    <input type="text" id="fname" readonly><br><br>
+
+    <label>Last Name:</label>
+    <input type="text" id="lname" readonly><br><br>
+
+    <button type="button" onclick="fillNames()">Enter Names</button>
+</form>
+
+<script>
+function fillNames() {
+    var first = prompt("Enter First Name:");
+    var last = prompt("Enter Last Name:");
+
+    document.getElementById("fname").value = first;
+    document.getElementById("lname").value = last;
+}
+</script>
+
+</body>
+</html>

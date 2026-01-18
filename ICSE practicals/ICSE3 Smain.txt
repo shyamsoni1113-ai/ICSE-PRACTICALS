@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+table, th, td {
+    border: 1px solid black;
+}
+</style>
+</head>
+
+<body>
+
+<h2>MY LAST SEMESTER MARKS</h2>
+
+<table style="width:100%">
+    <tr>
+        <th>SUBJECT</th>
+        <th>MAXIMUM MARKS</th>
+        <th>OBTAINED</th>
+        <th>GRADE</th>
+    </tr>
+
+    <tr>
+        <td>APPLIED PHYSCIS</td>
+        <td>100</td>
+        <td>79</td>
+        <td>B</td>
+    </tr>
+
+    <tr>
+        <td>ENGLISH</td>
+        <td>100</td>
+        <td>90</td>
+        <td>A</td>
+    </tr>
+
+    <tr>
+        <td>MATHS</td>
+        <td>100</td>
+        <td>85</td>
+        <td>A</td>
+    </tr>
+
+    <tr>
+        <td>COMMUNICATION</td>
+        <td>100</td>
+        <td>98</td>
+        <td>A</td>
+    </tr>
+
+<tr>
+        <td>ICSE</td>
+        <td>100</td>
+        <td>80</td>
+        <td>A</td>
+    </tr>
+
+</table>
+
+</body>
+</html>

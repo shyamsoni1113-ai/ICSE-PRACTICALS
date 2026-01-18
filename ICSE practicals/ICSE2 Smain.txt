@@ -1,0 +1,22 @@
+<!DOCTYPE html >
+<html >
+<head›
+<tittle> MY FRIENDS </title>
+<style>
+UI {
+list-style:circle; 
+font-family: Arial; 
+font-size: 14px;
+}
+</style>
+</head>
+<body>
+<h1 > MY FRIENDS </h1>
+<ul>
+<li> NILESH </li>
+<li> ARYAN </li>
+<li> MOHAN </li>
+<li>ROHAN </li>
+<li>SOHAN </LI>
+</body>
+</html>

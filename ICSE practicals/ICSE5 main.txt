@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+</head>
+<body>
+
+<h2>Login Page</h2>
+
+Username:<br>
+<input type="text" id="user"><br><br>
+
+Password:<br>
+<input type="password" id="pass"><br><br>
+
+<button onclick="
+if(pass.value=='4262'){
+window.open('icse5 welcome.html','_blank');
+}else{
+alert('Incorrect Password!');
+}
+">
+Login
+</button>
+
+</body>
+</html>

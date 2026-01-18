@@ -1,0 +1,16 @@
+<!DOCTYPE html >
+<html>
+<head>
+‹tittle>IMAGE DISPLAY </title>
+<style>
+Img {
+height: 300px;
+ width: 300px;
+}
+</style>
+ </head>
+<body>
+<h1>THE TAJMAHAL </h1>
+<img src = "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx5pKCZYOAZiai3ubI4GO1C7EmMKb6AUuTDQHCB7TsfGlcrJxF_xFpFWLfy9gv_rYQMTImwLHB_k9NaOp4JHuLmdF967FL6WwaStWD7J7ENoZWi0WOZBkmTPjk8AcGdwGFHRwbd=s1360-w1360-h1020-rw">
+</body>
+</html>
